@@ -18,3 +18,6 @@
 ### Youtube link for presentation
 
 ### Reference
+1. [Read and Write in Excel file](https://stackoverflow.com/questions/1516144/how-to-read-and-write-excel-file) <br>
+2. [Convert to PDF File by using iText](https://stackoverflow.com/questions/45886648/convert-excel-to-pdf-java-using-itext) <br>
+3. [Create Table in PDF file](https://www.concretepage.com/itext/create-pdf-with-text-list-table-in-java-using-itext)
